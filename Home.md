@@ -2,7 +2,9 @@ wechat-framework
 ===
 ``wechat-framework``简介
 ---
-``wechat-framework``是一个帮助开发者简化开发微信公众号的一套轻量级的应用框架。目前已经将应用与微信服务器之间的消息接收与返回完全封装完成：接收到的消息封装成``WechatRequest``对象，返回的消息封装成``WechatResponse``对象，微信公众号的消息加解密方式可以任选，安全模式的加解密同样不需要开发者操心，开发者完全不用关注太细节的问题，开发者只需要关注业务代码。
+* ``wechat-framework``是一个``Java``开发的微信公众平台框架，基于``wechat4j``框架的基础之上进行开发，将``wechat4j``框架的底层代码全部替换改造。
+* ``wechat-framework``是一个帮助开发者简化开发微信公众号的一套轻量级的``Java``应用框架。目前已经将应用与微信服务器之间的消息接收与返回完全封装完成：接收到的消息封装成``WechatRequest``对象，返回的消息封装成``WechatResponse``对象，微信公众号的消息加解密方式可以任选，安全模式的加解密同样不需要开发者操心，开发者完全不用关注太细节的问题，开发者只需要关注业务代码。
+
 ``wechat-framework``主要构成部分
 ---
 >* ``wechat-core``：
@@ -149,6 +151,7 @@ public class MyService extends WechatSupport {
 
 上面代码中的``onText()``是WechatSupport的父类消息转发器WechatDispatcher中的抽象方法，需要你自己的类来实现，表示对文本消息的处理，示例中是接收到用户的消息之后，返回给用户“文本回复：原句返回”文本消息。
 ``onImage()``则是示例原图返回的消息。
+``注：该消息中心处理类开发完成之后，必须将类的全路径配置在web.xml的用户自定义消息处理中心``，详细请参照以上步骤的``web.xml``配置。
 
 ## 如何得到微信的请求参数
 继承了``WechatSupport``类之后，你可以通过``wechatRequest.getFromUserName()``类似的方法来得到微信服务器请求的参数。详细信息请阅读[微信请求参数](https://github.com/vcdemon/wechat-framework/wiki/3-%E5%BE%97%E5%88%B0%E5%BE%AE%E4%BF%A1%E8%AF%B7%E6%B1%82%E5%8F%82%E6%95%B0)
