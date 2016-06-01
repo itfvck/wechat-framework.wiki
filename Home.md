@@ -150,7 +150,7 @@ public class MyService extends WechatSupport {
 ```
 
 上面代码中的``onText()``是WechatSupport的父类消息转发器WechatDispatcher中的抽象方法，需要你自己的类来实现，表示对文本消息的处理，示例中是接收到用户的消息之后，返回给用户“文本回复：原句返回”文本消息。
-``onImage()``则是示例原图返回的消息。
+``onImage()``则是示例原图返回的消息。<br>
 ``注：该消息中心处理类开发完成之后，必须将类的全路径配置在web.xml的用户自定义消息处理中心``，详细请参照以上步骤的``web.xml``配置。
 
 ## 如何得到微信的请求参数
