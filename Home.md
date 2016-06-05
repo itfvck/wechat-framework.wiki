@@ -160,7 +160,7 @@ public class MyService extends WechatSupport {
 ## 如何响应用户信息
 以文本信息为例，响应文本信息只需要在你的``onText``方法中使用``formatWechatResponse(wechatRequest, wechatResponse)``即可（参见上面的代码例子）
 
-## wechatframework示例项目
+## wechat-framework示例项目
 * [wechat-framework](https://github.com/vcdemon/wechat-framework/)
 
 如果你有好的demo项目，请邮件或者修改本文件然后pull request给我，我会列在上面。
