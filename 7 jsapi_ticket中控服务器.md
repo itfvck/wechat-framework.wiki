@@ -1,4 +1,7 @@
 ``jsapi_ticket``是使用``js-sdk``必须要的一个凭证，需要配置在``js``中。
+
+#### 附录：[参考JS-SDK授权验证](https://github.com/vcdemon/wechat-framework/wiki/9-JS-SDK%E9%AA%8C%E8%AF%81%E4%BB%A3%E7%A0%81)
+
 ## ``jsapi_ticket``获取
  要获取jsapi_ticket可以使用如下的方法
 ```java
