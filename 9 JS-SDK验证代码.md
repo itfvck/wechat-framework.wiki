@@ -1,3 +1,4 @@
+
 # JS-SDK验证代码
 
 该验证实质上就是一个前端的JS与后台做一个ajax交互，由JS向后台ajax提交一个参数url，url即为当前的地址栏url，再将后台返回的结果异步写入微信JS-SDK的wx.config代码中。
