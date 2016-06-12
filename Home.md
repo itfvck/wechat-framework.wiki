@@ -42,14 +42,7 @@ wechat4j.properties配置文件的配置项意义参见[wechat4j配置文件解�
 
 ### 第二步：
 * 配置``web.xml``
-  * 1 配置access_token、jsapi_token定时刷新的监听器
-  ```xml
-  <!-- token定时刷新监听器 -->
-	<listener>
-		<listener-class>com.itfvck.wechatframework.core.token.TokenListener</listener-class>
-	</listener>
-  ```
-  * 2 配置消息接收入口Servlet
+  * 1 配置消息接收入口Servlet
 
 ```xml
 <servlet>
@@ -64,8 +57,8 @@ wechat4j.properties配置文件的配置项意义参见[wechat4j配置文件解�
 	<load-on-startup>1</load-on-startup>
 </servlet>
 <servlet-mapping>
-		<servlet-name>WechatframeworkServlet</servlet-name>
-		<url-pattern>/wechat/dispacther</url-pattern>
+	<servlet-name>WechatframeworkServlet</servlet-name>
+	<url-pattern>/wechat/dispacther</url-pattern>
 </servlet-mapping>
 ```
 该配置文件在``wechatframework-demo``项目中
